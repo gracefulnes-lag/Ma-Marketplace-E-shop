@@ -1,2 +1,2 @@
 # Ma-Marketplace-E-shop
-Sell and byu whatever you want in Congo
+Sell and buy whatever you want in Congo
